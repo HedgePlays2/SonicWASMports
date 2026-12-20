@@ -12,23 +12,26 @@ Sonic 3: Angel Island Revisited: https://projects.sappharad.com/s3air_ios/ iOS a
 
 Open Sonic: https://clarkeadg.github.io/opensonic-js/ (Old Sonic Engine)
 
-I can't believe its not Sonic 1!
-https://jojudge.com/ICBINS1/
-
 Motobug Engine: https://coderman64.github.io/motobug-engine/ Another Sonic Engine in the browser.
 
 Sonic The Hedgehog (2013): https://hedgeplays2.github.io/sonic-1-jsdlivr/
 Sonic The Hedgehog 2 is here: https://hedgeplays2.github.io/Sonic2-Web-Port/
+NO SOUND
 
 Sonic Mania (Plus): https://hedgeplays2.github.io/Sonic-Mania-Plus-WEB/
 
 Sonic CD: https://hedgeplays2.github.io/Sonic-CD-Web/
 
-Sonic 1 Forever and Sonic 2 Abslute: https://www.ayuwoki.online/forever/ 
-Needs the data.rsdks/Apks and the set up zips.
+Sonic 1 Forever: https://s1f.t4ctica1yt.workers.dev/
+
+Sonic 2 Absolute: https://s2a.t4ctica1yt.workers.dev/
 
 Sonic Worlds Next: (Engine) https://grubbyplaya.github.io/Sonic-Worlds-Next-WASM/Sonic%20Worlds%20Next.html
 
 Sonic 4 Episode 1: https://wamwoowam.github.io/sonic4/
 
 Sonic Time Twisted: https://hedgeplays2.github.io/stt-web-port/
+
+Sonic Generations: https://sonicgens2011.t4ctica1yt.workers.dev/
+
+Sonic Triple Trouble 16-Bit: https://sonic-triple-trouble-16-bit-webport.pages.dev/
